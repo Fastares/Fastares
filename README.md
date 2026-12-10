@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Fastares
 - 👀 I’m interested in ... coding
-- 🌱 I’m currently learning ... roblox lua and fnf physic engine lua
+- 🌱 I’m currently learning ... roblox lua
 - 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me ...
 
